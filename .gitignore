@@ -30,3 +30,7 @@ Thumbs.db
 # Cache
 .cache/
 .parcel-cache/
+
+# Large files
+frontend/mobilepos_frontend.zip
+*.zip
